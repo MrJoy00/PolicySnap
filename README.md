@@ -2,6 +2,12 @@
 
 A modern native Android app built with **Kotlin + Jetpack Compose (Material 3)** for scanning customer insurance policy images and uploading extracted details straight to **Google Sheets**.
 
+## Download & Install (Android)
+
+- **[Download PolicySnap-v1.0.0.apk](https://github.com/MrJoy00/PolicySnap/raw/main/releases/PolicySnap-v1.0.0.apk)** (~60.2 MB, Android 7.0+ / `minSdk 24`)
+- **SHA-256:** `e7fbaa085bbfffbc36d84857d359b988e9fddb8d81cce8030c3cfb4085858265`
+- Open the downloaded `.apk` on your phone, allow *Install unknown apps* if prompted, and install.
+
 ## Features
 
 - **Modern Material 3 UI/UX** — Emerald-teal & slate fintech design, light & dark mode support, edge-to-edge layout, floating rounded navigation bar, animated scan laser overlay, and tabular numerals (`₹` Indian rupee formatting).

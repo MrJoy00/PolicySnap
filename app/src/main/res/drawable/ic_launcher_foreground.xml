@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,29h24l10,10v37c0,2.2 -1.8,4 -4,4H38c-2.2,0 -4,-1.8 -4,-4V33C34,30.8 35.8,29 38,29z" />
+    <path
+        android:fillColor="#99F6E4"
+        android:pathData="M62,29v10h10z" />
+    <!-- Scan bar accent -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M29,52h50v4H29z" />
+    <!-- Subtle document lines -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M41,43h14v3.5H41zM41,62h26v3.5H41zM41,69h18v3.5H41z" />
+</vector>
